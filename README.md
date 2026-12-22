@@ -78,6 +78,17 @@ KatalogMerch/
    - Pindai kode QR menggunakan aplikasi **Expo Go** di perangkat Android atau iOS.
    - Atau tekan `a` untuk membuka di emulator Android, `i` untuk simulator iOS, dan `w` untuk menjalankan di browser web.
 
+## Challenges & Solutions
+
+- **Tantangan 1: Kode UI menumpuk di satu file (`App.js`)**
+  - **Solusi:** Memecah 5 bagian antarmuka utama menjadi komponen modular di dalam folder `components/` (`Header.js`, `ServiceGrid.js`, `PromoBanner.js`, `MerchantsSection.js`, dan `BottomNavigation.js`) sehingga kode lebih rapi dan mudah dikelola.
+
+- **Tantangan 2: Tampilan header/navigasi bawah tertutup StatusBar atau *home indicator***
+  - **Solusi:** Menyesuaikan `paddingTop` pada `Header.js` dan `paddingBottom` pada `BottomNavigation.js` menggunakan pengecekan `Platform.OS` (Android vs iOS) agar tata letak tetap aman di berbagai perangkat.
+
+- **Tantangan 3: Sinkronisasi repositori GitHub (`[rejected] fetch first`)**
+  - **Solusi:** Menarik perubahan terbaru dari remote repository terlebih dahulu menggunakan perintah `git pull origin master` sebelum melakukan `git push` kembali.
+
 ## Screenshot dari Handphone
 <img width="280" alt="tp5 1 (1)" src="https://github.com/user-attachments/assets/544f4332-25d9-40b8-93df-9ef275321cca" />
 <img width="280" alt="tp5 (1)" src="https://github.com/user-attachments/assets/86134e44-0899-4d1b-b55b-76607793da78" />
